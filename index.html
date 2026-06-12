@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <section id="start-screen">
+            <h1>Mctaba Quiz App</h1>
+            <p>Test your knowledge and see how well you score!</p>
+
+            <button id="start-btn">Start Quiz</button>
+
+            <div id="last-score"></div>
+        </section>
+
+
+        <section id="quiz-screen" class="hidden">
+
+            <div class="top-bar">
+                <div id="progress-text">Question 1 of 15</div>
+                <div id="timer">15</div>
+            </div>
+
+            <div class="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+
+            <h2 id="question-text"></h2>
+
+            <div id="answers-container"></div>
+
+            <p id="score-display">Score: 0</p>
+
+        </section>
+
+
+        <section id="results-screen" class="hidden">
+            <h2>Quiz Complete!</h2>
+
+            <p id="final-score"></p>
+            <p id="percentage"></p>
+            <p id="grade"></p>
+            <p id="message"></p>
+
+            <button id="review-btn">Review Answers</button>
+            <button id="restart-btn">Restart Quiz</button>
+        </section>
+        <section id="review-screen" class="hidden">
+            <h2>Review Answers</h2>
+
+            <div id="review-container"></div>
+
+            <button id="back-btn">Back To Results</button>
+        </section>
+    </div>
+
+    <script src="question.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
